@@ -1,6 +1,6 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 import pandas as pd
-def chunk_pages(pages, chunk_size=500, chunk_overlap=100) -> pd.DataFrame:
+def chunk_pages(pages, chunk_size=350, chunk_overlap=70) -> pd.DataFrame:
     text_splitter = RecursiveCharacterTextSplitter(chunk_size=chunk_size, chunk_overlap=chunk_overlap)
     texts = pages["text"].tolist()
     metadatas = [{"page_number": pn} for pn in pages["page_number"]]
