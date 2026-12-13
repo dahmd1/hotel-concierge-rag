@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnements
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Index vectoriel local (sera généré par scripts/build_index.py)
+chroma_db/
